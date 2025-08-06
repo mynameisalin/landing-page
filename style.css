@@ -1,3 +1,5 @@
+/*THIS IS SECTION ONE*/
+
 body {
     display: flex;
     flex-direction: column;
@@ -5,7 +7,7 @@ body {
 }
 
 .logo {
-    max-width: 40px;
+    max-width: 70px;
     height: auto;
     padding-top: 32px;
 }
@@ -21,12 +23,22 @@ h1 {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     padding: 0px 48px;
     flex-shrink: 1;
-    
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
 }
 
 .header { 
     display: flex;
     justify-content: space-between;
+    align-items: flex-start;
+}
+
+.navAndImage {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    padding-top: 16px;
 }
 
 ul {
@@ -34,11 +46,20 @@ ul {
     list-style-type: none;
     gap: 16px;
     padding-top: 16px;
-    
+    margin: 0;
 }
+
 
 li {
     font-size: 18px;
+}
+
+
+.meow-img {
+    max-width: 150px;
+    height: auto;
+    margin-top: 8px;
+    
 }
 
 .websiteInfo {
@@ -51,4 +72,4 @@ button {
     margin-bottom: 32px;
 }
 
-
+/*THIS IS SECTION ONE*/
