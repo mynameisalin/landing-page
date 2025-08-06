@@ -1,0 +1,54 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.logo {
+    max-width: 40px;
+    height: auto;
+    padding-top: 32px;
+}
+
+h1 {
+    font-weight: 900;
+    font-size: 48px;
+}
+
+.sectionOne {
+    background-color: #1c253c;
+    color: #dab600;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0px 48px;
+    flex-shrink: 1;
+    
+}
+
+.header { 
+    display: flex;
+    justify-content: space-between;
+}
+
+ul {
+    display: flex;
+    list-style-type: none;
+    gap: 16px;
+    padding-top: 16px;
+    
+}
+
+li {
+    font-size: 18px;
+}
+
+.websiteInfo {
+    display: block;
+    max-width: 350px;
+    
+}
+
+button {
+    margin-bottom: 32px;
+}
+
+
