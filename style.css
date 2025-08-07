@@ -55,13 +55,6 @@ li {
 }
 
 
-.meow-img {
-    max-width: 150px;
-    height: auto;
-    margin-top: 8px;
-    
-}
-
 .websiteInfo {
     display: block;
     max-width: 350px;
@@ -73,3 +66,48 @@ button {
 }
 
 /*THIS IS SECTION ONE*/
+
+
+/*THIS IS SECTION TWO*/
+
+.sectionTwo {
+    background-color: #FFCB05;
+    color: #00274C;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.headerTwo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.content {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: x-large;
+    font-weight: 900;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+}
+
+.sniff {
+    max-width: 300px;
+    max-height: 300px;
+}
+
+.rafa {
+    max-width: 300px;
+    max-height: 300px;
+}
+
+.brizz {
+    max-width: 300px;
+    max-height: 300px;
+}
