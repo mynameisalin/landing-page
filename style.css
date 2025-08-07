@@ -111,3 +111,73 @@ button {
     max-width: 300px;
     max-height: 300px;
 }
+
+/*THIS IS SECTION TWO*/
+
+/*THIS IS SECTION THREE*/
+
+.sectionThree {
+    background-color: #F3F2EA;
+    color: #00274C;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 32px;
+}
+
+.contentBox {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.quote {
+    font-style: italic;
+    font-weight: 500;
+}
+
+.guz {
+    display: flex;
+    justify-content: end;
+}
+
+.guzPic {
+    display: flex;
+    justify-content: end;
+    margin-top: 8px;
+    width: auto;
+    height: 100px;
+}
+
+/*THIS IS SECTION THREE*/
+
+/*THIS IS SECTION FOUR*/
+
+.sectionFour {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F3F2EA;
+    color: #00274C;
+    padding: 64px;
+    display: flex;
+    justify-content: center;
+}
+
+.newsBox {
+    display: flex;
+    background-color: #00274C;
+    color: #FFCB05;
+    border-radius: 30px;
+}
+
+.signUp {
+    display: flex;
+    flex-direction: column;
+    padding-left: 32px;
+    padding-right: 128px;
+    
+}
+
+.newsButton {
+    display: flex;
+    justify-content: end;
+    align-self: flex-end;
+    padding-right: 32px;
+
+}
